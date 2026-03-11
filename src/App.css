@@ -1,0 +1,29 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+#drums-container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+}
+
+.drum-pad {
+  font-size: 2rem;
+  margin: 5px;
+}
+
+#display {
+  margin: 20px;
+  font-size: 2rem;
+}
