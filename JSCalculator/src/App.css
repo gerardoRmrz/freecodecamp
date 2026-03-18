@@ -1,0 +1,62 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+#display-section {
+  background-color: aliceblue;
+  border-radius: 5px;
+  font-size: 2.5rem;
+}
+
+#display {
+  background-color: cornsilk;
+  color: #1a1a1a;
+  text-align: end;
+}
+
+#keypad-section {
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  font-size: 2rem;
+}
+
+.buttons {
+  border-color: chartreuse;
+}
+
+.item0 {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  background-color: brown;
+}
+
+.item14 {
+  grid-column-start: 4;
+  grid-column-end: 5;
+  grid-row-start: 4;
+  grid-row-end: 6;
+  background-color: orange;
+  color: #1a1a1a;
+}
+
+.item15 {
+  grid-column-start: 1;
+  grid-column-end: 3;
+}
