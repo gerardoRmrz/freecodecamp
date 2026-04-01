@@ -37,24 +37,36 @@
   background-color: #242424;
 }
 
+#timer-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 5vh;
+}
+
 #timer {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  border-color: aliceblue;
+  border-style: solid;
+  border-radius: 50px;
+  width: 17vw;
+  padding-top: 3vh;
 }
 
-#display {
+#time-left {
   display: flex;
   flex-direction: row;
   align-items: center;
   justify-content: center;
-  width: 15vw;
   height: 15vh;
   font-size: 5rem;
-  border-color: aliceblue;
-  border-style: solid;
-  border-radius: 20px;
   margin-top: 0;
   margin-bottom: 0;
+}
+
+#timer-label {
+  margin: 0;
 }
